@@ -1,5 +1,3 @@
-# ProjectFU Resource Modification Macro
-
 This macro is capable of adjusting HP, MP, IP, and even Zero Power clocks while respecting damage affinities (and ignoring them where applicable).
 
 ![image](https://github.com/user-attachments/assets/0a9ea7a7-f9d9-4302-83a1-4f098e3bdc9c)
