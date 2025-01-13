@@ -1,3 +1,15 @@
+- [How to Use](#how-to-use)
+- [Included Macros](#included-macros)
+  - [Adjust Ability Clock](#adjust-ability-clock)
+  - [Adjust Resource Points](#adjust-resource-points)
+  - [Apply Damage](#apply-damage)
+  - [Generic Resource Adjustment](#generic-resource-adjustment)
+  - [Increment ZP](#increment-zp)
+  - [Remove Status Effects](#remove-status-effects)
+  - [Reset ZP](#reset-zp)
+  - [Resources To Max](#resources-to-max)
+
+
 This is a collection of macros intended to be triggered by [Advanced Macros](https://foundryvtt.com/packages/advanced-macros), such as with [Monk's Active Tile Triggers](https://foundryvtt.com/packages/monks-active-tiles/) in order to perform some basic operations on tokens in a scene.
 
 Each of these macros is compatible with both 2.3.11 and the 2.4.x branch of Project FU.
@@ -66,7 +78,7 @@ Increment a set of actors' Zero Power clocks if any are found.
 
 This macro expects a list of names, UUIDs, or ids for an actor, token, or token document.
 
-## [Remove Status Effects
+## Remove Status Effects
 Remove all status effects from a set of actors.  By default, this will simply disable the ActiveEffect that applies the status effect, which currently will leave the icon on the actor's character sheet enabled, indicating the effect is active.  it does not, however, actually affect the actor's attributes.  It can be configured to instead delete these ActiveEffects.
 
 This macro expects a list of names, UUIDs, or ids for an actor, token, or token document.
